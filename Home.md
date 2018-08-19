@@ -10,4 +10,4 @@ Características básicas:
 * La reserva calcula el importe total acorde a los dias elegidos.
 * La reserva se almacena en la base de datos.
 * Se pueden consultar las reservas realizadas en el hotel y eliminar la que que se considere oportuna.
-
+![](sa)
