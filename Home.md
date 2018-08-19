@@ -11,3 +11,6 @@ Características básicas:
 * La reserva se almacena en la base de datos.
 * Se pueden consultar las reservas realizadas en el hotel y eliminar la que que se considere oportuna.
 ![](https://user-images.githubusercontent.com/35290259/44307618-a05a3d80-a3a5-11e8-9943-6a828ab3b7e9.PNG)
+![](https://user-images.githubusercontent.com/35290259/44307619-a0f2d400-a3a5-11e8-829c-6043fc073237.PNG)
+![](https://user-images.githubusercontent.com/35290259/44307620-a0f2d400-a3a5-11e8-84d9-8d8335a65bdb.PNG)
+![](https://user-images.githubusercontent.com/35290259/44307621-a0f2d400-a3a5-11e8-8122-cc662779f9a2.PNG)
